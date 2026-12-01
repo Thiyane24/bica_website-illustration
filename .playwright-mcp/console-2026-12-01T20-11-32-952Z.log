@@ -1,0 +1,33 @@
+[     246ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:22165
+[     563ms] ReferenceError: stage is not defined
+    at applyLayout (http://127.0.0.1:5173/src/components/HeroCarousel.tsx?t=1796155886224:193:7)
+    at http://127.0.0.1:5173/src/components/HeroCarousel.tsx?t=1796155886224:204:5
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:20317:20)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:1133:72)
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:9773:163)
+    at commitHookLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:9753:60)
+    at commitLayoutEffectOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:10679:26)
+    at recursivelyTraverseLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:11718:13)
+    at commitLayoutEffectOnFiber (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:10767:13)
+    at recursivelyTraverseLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:11718:13)
+[     562ms] [WARNING] %s
+
+%s
+ An error occurred in the <HeroCarousel> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:7241
+[     565ms] ReferenceError: stage is not defined
+    at applyLayout (http://127.0.0.1:5173/src/components/HeroCarousel.tsx?t=1796155886224:193:7)
+    at http://127.0.0.1:5173/src/components/HeroCarousel.tsx?t=1796155886224:204:5
+    at Object.react_stack_bottom_frame (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:20317:20)
+    at runWithFiberInDEV (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:1133:72)
+    at commitHookEffectListMount (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:9773:163)
+    at commitHookLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:9753:60)
+    at reappearLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:11827:13)
+    at recursivelyTraverseReappearLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:11975:11)
+    at reappearLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:11863:13)
+    at recursivelyTraverseReappearLayoutEffects (http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:11975:11)
+[     563ms] [WARNING] %s
+
+%s
+ An error occurred in the <HeroCarousel> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:5173/node_modules/.vite/deps/react-dom_client.js?v=9fc3de38:7241

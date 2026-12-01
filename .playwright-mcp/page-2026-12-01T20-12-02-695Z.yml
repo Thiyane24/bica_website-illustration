@@ -1,0 +1,740 @@
+- generic [ref=f8e2]:
+  - link "Skip to content" [ref=f8e3] [cursor=pointer]:
+    - /url: "#main"
+  - main [ref=f8e4]:
+    - region "BICA Maputo signature drinks" [ref=f8e5]:
+      - generic [ref=f8e6]: Signature drinks
+      - article [ref=f8e8]:
+        - generic [ref=f8e9]:
+          - generic [ref=f8e10]: FRUIT
+          - generic [ref=f8e12]:
+            - img "Fresh Fruit Mix, Mango, passion fruit, orange & pineapple blend"
+      - generic [ref=f8e13]:
+        - link "BICA Maputo home" [ref=f8e14] [cursor=pointer]:
+          - /url: "#top"
+          - generic [ref=f8e15]: BICA
+        - tablist "Signature drinks" [ref=f8e16]:
+          - generic [ref=f8e17]:
+            - tab "Fruit Mix" [selected] [ref=f8e18] [cursor=pointer]
+            - tab "Bica Cappuccino" [ref=f8e19] [cursor=pointer]
+            - tab "Vietnamese" [ref=f8e20] [cursor=pointer]
+            - tab "Filthy Chai" [ref=f8e21] [cursor=pointer]
+            - tab "Watermelon" [ref=f8e22] [cursor=pointer]
+        - generic [ref=f8e23]:
+          - link "Menu" [ref=f8e24] [cursor=pointer]:
+            - /url: "#menu"
+          - generic [aria-hidden] [ref=f8e25]: "|"
+          - button "Receipt (0)" [ref=f8e26] [cursor=pointer]
+      - button "Previous drink" [ref=f8e27] [cursor=pointer]
+      - generic [ref=f8e31]:
+        - button "ADD TO ORDER · 380 MT" [ref=f8e32] [cursor=pointer]
+        - link "EXPLORE MENU" [ref=f8e33] [cursor=pointer]:
+          - /url: "#menu"
+      - button "Next drink" [ref=f8e34] [cursor=pointer]
+    - generic [ref=f8e38]:
+      - generic [ref=f8e39]:
+        - paragraph [ref=f8e40]: A little pause in the city
+        - heading "Maputo never slows down. Your coffee shouldn't either." [level=2] [ref=f8e41]
+        - paragraph [ref=f8e42]: Dog-friendly Coffee Shop & Fresh Fruit Bar in the Heart of Maputo.
+        - generic [ref=f8e43]: 100% Dog-Friendly
+      - generic [ref=f8e48]:
+        - article [ref=f8e49]:
+          - generic [ref=f8e50]:
+            - heading "Inside Mundo's Maputo" [level=3] [ref=f8e54]
+            - paragraph [ref=f8e55]: BICA's iconic Julius Nyerere walk-up window, specialty grinders and dog-friendly outdoor patio.
+          - img "BICA's walk-up storefront at Mundo's Maputo" [ref=f8e57]
+        - article [ref=f8e58]:
+          - generic [ref=f8e59]:
+            - heading "Personal Maputo Hospitality" [level=3] [ref=f8e62]
+            - paragraph [ref=f8e63]: Handcrafted iced drinks, handwritten names on every cup and real community warmth.
+          - img "A handcrafted BICA iced drink with a handwritten name on its cup" [ref=f8e65]
+        - article [ref=f8e66]:
+          - generic [ref=f8e67]:
+            - heading "Freshly Baked & Local" [level=3] [ref=f8e70]
+            - paragraph [ref=f8e71]: Thick stuffed gourmet cookies, DIY croissants and local Mozambican spring water Vumba.
+          - img "A stack of freshly baked stuffed cookies" [ref=f8e73]
+    - generic [ref=f8e75]:
+      - generic [ref=f8e76]:
+        - generic [ref=f8e77]:
+          - paragraph [ref=f8e78]: Breakfast · Coffee · Fruit
+          - heading "Made for your kind of morning" [level=2] [ref=f8e79]
+          - paragraph [ref=f8e80]: Coffee, breakfast and fresh drinks, made in the heart of Maputo.
+        - generic [ref=f8e81]:
+          - generic [ref=f8e82]: Search the menu
+          - searchbox "Search the menu" [ref=f8e86]
+      - generic [ref=f8e88]:
+        - group "Full Menu" [ref=f8e89]:
+          - button "All" [pressed] [ref=f8e90] [cursor=pointer]
+          - button "Breakfast" [ref=f8e91] [cursor=pointer]
+          - button "DIY Croissants" [ref=f8e92] [cursor=pointer]
+          - button "Coffee (Hot)" [ref=f8e93] [cursor=pointer]
+          - button "Hot Drinks" [ref=f8e94] [cursor=pointer]
+          - button "Cold Drinks" [ref=f8e95] [cursor=pointer]
+          - button "Other Drinks" [ref=f8e96] [cursor=pointer]
+          - button "Extras" [ref=f8e97] [cursor=pointer]
+        - region "Breakfast" [ref=f8e98]:
+          - generic [ref=f8e99]:
+            - heading "Breakfast" [level=3] [ref=f8e100]
+            - generic [ref=f8e101]: 10 items
+          - list [ref=f8e102]:
+            - listitem [ref=f8e103]:
+              - generic [ref=f8e104]:
+                - generic [ref=f8e105]:
+                  - heading "Breakfast Wrap" [level=4] [ref=f8e106]
+                  - generic [ref=f8e107]: 375 Mt
+                - paragraph [ref=f8e108]: Tortilla with scrambled eggs, ham, cheese & avocado
+              - button "Add Breakfast Wrap" [ref=f8e109] [cursor=pointer]:
+                - generic [ref=f8e110]: Add
+                - generic [aria-hidden] [ref=f8e111]: +
+            - listitem [ref=f8e112]:
+              - generic [ref=f8e113]:
+                - generic [ref=f8e114]:
+                  - heading "Bica Croissant" [level=4] [ref=f8e115]
+                  - generic [ref=f8e116]: 500 Mt
+                - paragraph [ref=f8e117]: Croissant filled with grilled halloumi, jam, cheese, rocket & onion rings
+              - button "Add Bica Croissant" [ref=f8e118] [cursor=pointer]:
+                - generic [ref=f8e119]: Add
+                - generic [aria-hidden] [ref=f8e120]: +
+            - listitem [ref=f8e121]:
+              - generic [ref=f8e122]:
+                - generic [ref=f8e123]:
+                  - heading "French Toast" [level=4] [ref=f8e124]
+                  - generic [ref=f8e125]: 450 Mt
+                - paragraph [ref=f8e126]: Brioche bread served with seasonal fruits & honey
+              - button "Add French Toast" [ref=f8e127] [cursor=pointer]:
+                - generic [ref=f8e128]: Add
+                - generic [aria-hidden] [ref=f8e129]: +
+            - listitem [ref=f8e130]:
+              - generic [ref=f8e131]:
+                - generic [ref=f8e132]:
+                  - heading "Granola Bowl" [level=4] [ref=f8e133]
+                  - generic [ref=f8e134]: 400 Mt
+                - paragraph [ref=f8e135]: Yogurt served with granola & a mix of seasonal fruits
+              - button "Add Granola Bowl" [ref=f8e136] [cursor=pointer]:
+                - generic [ref=f8e137]: Add
+                - generic [aria-hidden] [ref=f8e138]: +
+            - listitem [ref=f8e139]:
+              - generic [ref=f8e140]:
+                - generic [ref=f8e141]:
+                  - heading "Avo Toast" [level=4] [ref=f8e142]
+                  - generic [ref=f8e143]: 425 Mt
+                - paragraph [ref=f8e144]: Sourdough toast with smashed avocado & poached eggs
+              - button "Add Avo Toast" [ref=f8e145] [cursor=pointer]:
+                - generic [ref=f8e146]: Add
+                - generic [aria-hidden] [ref=f8e147]: +
+            - listitem [ref=f8e148]:
+              - generic [ref=f8e149]:
+                - generic [ref=f8e150]:
+                  - heading "French Avo" [level=4] [ref=f8e151]
+                  - generic [ref=f8e152]: 550 Mt
+                - paragraph [ref=f8e153]: Brioche bread with smashed avocado, bacon, poached egg & chili honey
+              - button "Add French Avo" [ref=f8e154] [cursor=pointer]:
+                - generic [ref=f8e155]: Add
+                - generic [aria-hidden] [ref=f8e156]: +
+            - listitem [ref=f8e157]:
+              - generic [ref=f8e158]:
+                - generic [ref=f8e159]:
+                  - heading "Eggs Benedict" [level=4] [ref=f8e160]
+                  - generic [ref=f8e161]: 475 Mt
+                - paragraph [ref=f8e162]: English muffin with ham, poached eggs & homemade hollandaise sauce
+              - button "Add Eggs Benedict" [ref=f8e163] [cursor=pointer]:
+                - generic [ref=f8e164]: Add
+                - generic [aria-hidden] [ref=f8e165]: +
+            - listitem [ref=f8e166]:
+              - generic [ref=f8e167]:
+                - generic [ref=f8e168]:
+                  - heading "Eggs Royale" [level=4] [ref=f8e169]
+                  - generic [ref=f8e170]: 650 Mt
+                - paragraph [ref=f8e171]: English muffin with smoked salmon, poached eggs & homemade hollandaise sauce
+              - button "Add Eggs Royale" [ref=f8e172] [cursor=pointer]:
+                - generic [ref=f8e173]: Add
+                - generic [aria-hidden] [ref=f8e174]: +
+            - listitem [ref=f8e175]:
+              - generic [ref=f8e176]:
+                - generic [ref=f8e177]:
+                  - heading "Eggs Florentine" [level=4] [ref=f8e178]
+                  - generic [ref=f8e179]: 450 Mt
+                - paragraph [ref=f8e180]: English muffin with spinach, avocado & poached eggs with homemade hollandaise sauce
+              - button "Add Eggs Florentine" [ref=f8e181] [cursor=pointer]:
+                - generic [ref=f8e182]: Add
+                - generic [aria-hidden] [ref=f8e183]: +
+            - listitem [ref=f8e184]:
+              - generic [ref=f8e185]:
+                - generic [ref=f8e186]:
+                  - heading "Turkish Eggs" [level=4] [ref=f8e187]
+                  - generic [ref=f8e188]: 400 Mt
+                - paragraph [ref=f8e189]: Poached eggs served with creamy yogurt & chili oil, accompanied by sourdough toast
+              - button "Add Turkish Eggs" [ref=f8e190] [cursor=pointer]:
+                - generic [ref=f8e191]: Add
+                - generic [aria-hidden] [ref=f8e192]: +
+        - region [ref=f8e193]:
+          - generic [ref=f8e194]:
+            - heading "DIY Croissants" [level=3] [ref=f8e195]
+            - generic [ref=f8e196]: 16 items
+          - list [ref=f8e197]:
+            - listitem [ref=f8e198]:
+              - generic [ref=f8e200]:
+                - heading "Plain Croissant" [level=4] [ref=f8e201]
+                - generic [ref=f8e202]: 175 Mt
+              - button "Add Plain Croissant" [ref=f8e203] [cursor=pointer]:
+                - generic [ref=f8e204]: Add
+                - generic [aria-hidden] [ref=f8e205]: +
+            - listitem [ref=f8e206]:
+              - generic [ref=f8e208]:
+                - heading "Brie, Honey and Jam" [level=4] [ref=f8e209]
+                - generic [ref=f8e210]: 400 Mt
+              - button "Add Brie, Honey and Jam" [ref=f8e211] [cursor=pointer]:
+                - generic [ref=f8e212]: Add
+                - generic [aria-hidden] [ref=f8e213]: +
+            - listitem [ref=f8e214]:
+              - generic [ref=f8e216]:
+                - heading "Cheese, Ham & Tomato" [level=4] [ref=f8e217]
+                - generic [ref=f8e218]: 350 Mt
+              - button "Add Cheese, Ham & Tomato" [ref=f8e219] [cursor=pointer]:
+                - generic [ref=f8e220]: Add
+                - generic [aria-hidden] [ref=f8e221]: +
+            - listitem [ref=f8e222]:
+              - generic [ref=f8e224]:
+                - heading "Salmon, Jam, Cream Cheese & Capers" [level=4] [ref=f8e225]
+                - generic [ref=f8e226]: 650 Mt
+              - button "Add Salmon, Jam, Cream Cheese & Capers" [ref=f8e227] [cursor=pointer]:
+                - generic [ref=f8e228]: Add
+                - generic [aria-hidden] [ref=f8e229]: +
+            - listitem [ref=f8e230]:
+              - generic [ref=f8e232]:
+                - heading "Add avocado" [level=4] [ref=f8e233]
+                - generic [ref=f8e234]: 160 Mt
+              - button "Add Add avocado" [ref=f8e235] [cursor=pointer]:
+                - generic [ref=f8e236]: Add
+                - generic [aria-hidden] [ref=f8e237]: +
+            - listitem [ref=f8e238]:
+              - generic [ref=f8e240]:
+                - heading "Add halloumi" [level=4] [ref=f8e241]
+                - generic [ref=f8e242]: 260 Mt
+              - button "Add Add halloumi" [ref=f8e243] [cursor=pointer]:
+                - generic [ref=f8e244]: Add
+                - generic [aria-hidden] [ref=f8e245]: +
+            - listitem [ref=f8e246]:
+              - generic [ref=f8e248]:
+                - heading "Add salmon" [level=4] [ref=f8e249]
+                - generic [ref=f8e250]: 320 Mt
+              - button "Add Add salmon" [ref=f8e251] [cursor=pointer]:
+                - generic [ref=f8e252]: Add
+                - generic [aria-hidden] [ref=f8e253]: +
+            - listitem [ref=f8e254]:
+              - generic [ref=f8e256]:
+                - heading "Add brie" [level=4] [ref=f8e257]
+                - generic [ref=f8e258]: 250 Mt
+              - button "Add Add brie" [ref=f8e259] [cursor=pointer]:
+                - generic [ref=f8e260]: Add
+                - generic [aria-hidden] [ref=f8e261]: +
+            - listitem [ref=f8e262]:
+              - generic [ref=f8e264]:
+                - heading "Add bacon" [level=4] [ref=f8e265]
+                - generic [ref=f8e266]: 160 Mt
+              - button "Add Add bacon" [ref=f8e267] [cursor=pointer]:
+                - generic [ref=f8e268]: Add
+                - generic [aria-hidden] [ref=f8e269]: +
+            - listitem [ref=f8e270]:
+              - generic [ref=f8e272]:
+                - heading "Add capers" [level=4] [ref=f8e273]
+                - generic [ref=f8e274]: 150 Mt
+              - button "Add Add capers" [ref=f8e275] [cursor=pointer]:
+                - generic [ref=f8e276]: Add
+                - generic [aria-hidden] [ref=f8e277]: +
+            - listitem [ref=f8e278]:
+              - generic [ref=f8e280]:
+                - heading "Add Nutella" [level=4] [ref=f8e281]
+                - generic [ref=f8e282]: 150 Mt
+              - button "Add Add Nutella" [ref=f8e283] [cursor=pointer]:
+                - generic [ref=f8e284]: Add
+                - generic [aria-hidden] [ref=f8e285]: +
+            - listitem [ref=f8e286]:
+              - generic [ref=f8e288]:
+                - heading "Add banana" [level=4] [ref=f8e289]
+                - generic [ref=f8e290]: 80 Mt
+              - button "Add Add banana" [ref=f8e291] [cursor=pointer]:
+                - generic [ref=f8e292]: Add
+                - generic [aria-hidden] [ref=f8e293]: +
+            - listitem [ref=f8e294]:
+              - generic [ref=f8e296]:
+                - heading "Add cream cheese" [level=4] [ref=f8e297]
+                - generic [ref=f8e298]: 130 Mt
+              - button "Add Add cream cheese" [ref=f8e299] [cursor=pointer]:
+                - generic [ref=f8e300]: Add
+                - generic [aria-hidden] [ref=f8e301]: +
+            - listitem [ref=f8e302]:
+              - generic [ref=f8e304]:
+                - heading "Add scrambled eggs" [level=4] [ref=f8e305]
+                - generic [ref=f8e306]: 120 Mt
+              - button "Add Add scrambled eggs" [ref=f8e307] [cursor=pointer]:
+                - generic [ref=f8e308]: Add
+                - generic [aria-hidden] [ref=f8e309]: +
+            - listitem [ref=f8e310]:
+              - generic [ref=f8e312]:
+                - heading "Add sun-dried cherry tomatoes" [level=4] [ref=f8e313]
+                - generic [ref=f8e314]: 150 Mt
+              - button "Add Add sun-dried cherry tomatoes" [ref=f8e315] [cursor=pointer]:
+                - generic [ref=f8e316]: Add
+                - generic [aria-hidden] [ref=f8e317]: +
+            - listitem [ref=f8e318]:
+              - generic [ref=f8e320]:
+                - heading "Add cheddar & mozzarella" [level=4] [ref=f8e321]
+                - generic [ref=f8e322]: 150 Mt
+              - button "Add Add cheddar & mozzarella" [ref=f8e323] [cursor=pointer]:
+                - generic [ref=f8e324]: Add
+                - generic [aria-hidden] [ref=f8e325]: +
+        - region [ref=f8e326]:
+          - generic [ref=f8e327]:
+            - heading "Coffee (Hot)" [level=3] [ref=f8e328]
+            - generic [ref=f8e329]: 11 items
+          - list [ref=f8e330]:
+            - listitem [ref=f8e331]:
+              - generic [ref=f8e332]:
+                - generic [ref=f8e333]:
+                  - heading "Cappuccino" [level=4] [ref=f8e334]
+                  - generic [ref=f8e335]: 240 Mt
+                - paragraph [ref=f8e336]: Double shot espresso with steamed milk
+              - button "Add Cappuccino" [ref=f8e337] [cursor=pointer]:
+                - generic [ref=f8e338]: Add
+                - generic [aria-hidden] [ref=f8e339]: +
+            - listitem [ref=f8e340]:
+              - generic [ref=f8e341]:
+                - generic [ref=f8e342]:
+                  - heading "Flat White" [level=4] [ref=f8e343]
+                  - generic [ref=f8e344]: 300 Mt
+                - paragraph [ref=f8e345]: Double shot espresso with textured milk
+              - button "Add Flat White" [ref=f8e346] [cursor=pointer]:
+                - generic [ref=f8e347]: Add
+                - generic [aria-hidden] [ref=f8e348]: +
+            - listitem [ref=f8e349]:
+              - generic [ref=f8e350]:
+                - generic [ref=f8e351]:
+                  - heading "Cortado" [level=4] [ref=f8e352]
+                  - generic [ref=f8e353]: 250 Mt
+                - paragraph [ref=f8e354]: Equal parts espresso & steamed milk
+              - button "Add Cortado" [ref=f8e355] [cursor=pointer]:
+                - generic [ref=f8e356]: Add
+                - generic [aria-hidden] [ref=f8e357]: +
+            - listitem [ref=f8e358]:
+              - generic [ref=f8e359]:
+                - generic [ref=f8e360]:
+                  - heading "Café Latte" [level=4] [ref=f8e361]
+                  - generic [ref=f8e362]: 280 Mt
+                - paragraph [ref=f8e363]: Shot of espresso with steamed milk
+              - button "Add Café Latte" [ref=f8e364] [cursor=pointer]:
+                - generic [ref=f8e365]: Add
+                - generic [aria-hidden] [ref=f8e366]: +
+            - listitem [ref=f8e367]:
+              - generic [ref=f8e368]:
+                - generic [ref=f8e369]:
+                  - heading "Dirty Chai" [level=4] [ref=f8e370]
+                  - generic [ref=f8e371]: 300 Mt
+                - paragraph [ref=f8e372]: Spiced chai with a shot of espresso
+              - button "Add Dirty Chai" [ref=f8e373] [cursor=pointer]:
+                - generic [ref=f8e374]: Add
+                - generic [aria-hidden] [ref=f8e375]: +
+            - listitem [ref=f8e376]:
+              - generic [ref=f8e377]:
+                - generic [ref=f8e378]:
+                  - heading "Mocha" [level=4] [ref=f8e379]
+                  - generic [ref=f8e380]: 375 Mt
+                - paragraph [ref=f8e381]: Espresso with chocolate & steamed milk
+              - button "Add Mocha" [ref=f8e382] [cursor=pointer]:
+                - generic [ref=f8e383]: Add
+                - generic [aria-hidden] [ref=f8e384]: +
+            - listitem [ref=f8e385]:
+              - generic [ref=f8e387]:
+                - heading "Espresso (Single)" [level=4] [ref=f8e388]
+                - generic [ref=f8e389]: 150 Mt
+              - button "Add Espresso (Single)" [ref=f8e390] [cursor=pointer]:
+                - generic [ref=f8e391]: Add
+                - generic [aria-hidden] [ref=f8e392]: +
+            - listitem [ref=f8e393]:
+              - generic [ref=f8e395]:
+                - heading "Espresso (Double)" [level=4] [ref=f8e396]
+                - generic [ref=f8e397]: 200 Mt
+              - button "Add Espresso (Double)" [ref=f8e398] [cursor=pointer]:
+                - generic [ref=f8e399]: Add
+                - generic [aria-hidden] [ref=f8e400]: +
+            - listitem [ref=f8e401]:
+              - generic [ref=f8e402]:
+                - generic [ref=f8e403]:
+                  - heading "Macchiato" [level=4] [ref=f8e404]
+                  - generic [ref=f8e405]: 200 Mt
+                - paragraph [ref=f8e406]: Double shot espresso with a dash of milk
+              - button "Add Macchiato" [ref=f8e407] [cursor=pointer]:
+                - generic [ref=f8e408]: Add
+                - generic [aria-hidden] [ref=f8e409]: +
+            - listitem [ref=f8e410]:
+              - generic [ref=f8e411]:
+                - generic [ref=f8e412]:
+                  - heading "Americano" [level=4] [ref=f8e413]
+                  - generic [ref=f8e414]: 200 Mt
+                - paragraph [ref=f8e415]: Double shot espresso with hot water
+              - button "Add Americano" [ref=f8e416] [cursor=pointer]:
+                - generic [ref=f8e417]: Add
+                - generic [aria-hidden] [ref=f8e418]: +
+            - listitem [ref=f8e419]:
+              - generic [ref=f8e420]:
+                - generic [ref=f8e421]:
+                  - heading "Macchiatone" [level=4] [ref=f8e422]
+                  - generic [ref=f8e423]: 230 Mt
+                - paragraph [ref=f8e424]: Double shot espresso with steamed milk
+              - button "Add Macchiatone" [ref=f8e425] [cursor=pointer]:
+                - generic [ref=f8e426]: Add
+                - generic [aria-hidden] [ref=f8e427]: +
+        - region [ref=f8e428]:
+          - generic [ref=f8e429]:
+            - heading "Hot Drinks" [level=3] [ref=f8e430]
+            - generic [ref=f8e431]: 06 items
+          - list [ref=f8e432]:
+            - listitem [ref=f8e433]:
+              - generic [ref=f8e434]:
+                - generic [ref=f8e435]:
+                  - heading "Bica Cappuccino" [level=4] [ref=f8e436]
+                  - generic [ref=f8e437]: 280 Mt
+                - paragraph [ref=f8e438]: Double shot espresso with steamed milk & Nutella
+              - button "Add Bica Cappuccino" [ref=f8e439] [cursor=pointer]:
+                - generic [ref=f8e440]: Add
+                - generic [aria-hidden] [ref=f8e441]: +
+            - listitem [ref=f8e442]:
+              - generic [ref=f8e443]:
+                - generic [ref=f8e444]:
+                  - heading "Chai Latte" [level=4] [ref=f8e445]
+                  - generic [ref=f8e446]: 290 Mt
+                - paragraph [ref=f8e447]: A spiced blend of tea & milk
+              - button "Add Chai Latte" [ref=f8e448] [cursor=pointer]:
+                - generic [ref=f8e449]: Add
+                - generic [aria-hidden] [ref=f8e450]: +
+            - listitem [ref=f8e451]:
+              - generic [ref=f8e452]:
+                - generic [ref=f8e453]:
+                  - heading "Matcha Latte" [level=4] [ref=f8e454]
+                  - generic [ref=f8e455]: 380 Mt
+                - paragraph [ref=f8e456]: Ground green tea whisked with milk
+              - button "Add Matcha Latte" [ref=f8e457] [cursor=pointer]:
+                - generic [ref=f8e458]: Add
+                - generic [aria-hidden] [ref=f8e459]: +
+            - listitem [ref=f8e460]:
+              - generic [ref=f8e461]:
+                - generic [ref=f8e462]:
+                  - heading "Hot Chocolate" [level=4] [ref=f8e463]
+                  - generic [ref=f8e464]: 320 Mt
+                - paragraph [ref=f8e465]: Rich chocolate melted into steamed milk
+              - button "Add Hot Chocolate" [ref=f8e466] [cursor=pointer]:
+                - generic [ref=f8e467]: Add
+                - generic [aria-hidden] [ref=f8e468]: +
+            - listitem [ref=f8e469]:
+              - generic [ref=f8e470]:
+                - generic [ref=f8e471]:
+                  - heading "Nutella Hot Chocolate" [level=4] [ref=f8e472]
+                  - generic [ref=f8e473]: 430 Mt
+                - paragraph [ref=f8e474]: Rich chocolate melted into steamed milk with Nutella
+              - button "Add Nutella Hot Chocolate" [ref=f8e475] [cursor=pointer]:
+                - generic [ref=f8e476]: Add
+                - generic [aria-hidden] [ref=f8e477]: +
+            - listitem [ref=f8e478]:
+              - generic [ref=f8e479]:
+                - generic [ref=f8e480]:
+                  - heading "Filthy Chai" [level=4] [ref=f8e481]
+                  - generic [ref=f8e482]: 420 Mt
+                - paragraph [ref=f8e483]: The spiced chai you love turned into a latte
+              - button "Add Filthy Chai" [ref=f8e484] [cursor=pointer]:
+                - generic [ref=f8e485]: Add
+                - generic [aria-hidden] [ref=f8e486]: +
+        - region [ref=f8e487]:
+          - generic [ref=f8e488]:
+            - heading "Cold Drinks" [level=3] [ref=f8e489]
+            - generic [ref=f8e490]: 11 items
+          - list [ref=f8e491]:
+            - listitem [ref=f8e492]:
+              - generic [ref=f8e493]:
+                - generic [ref=f8e494]:
+                  - heading "Vietnamese Coffee" [level=4] [ref=f8e495]
+                  - generic [ref=f8e496]: 280 Mt
+                - paragraph [ref=f8e497]: Chilled espresso poured over condensed milk & ice
+              - button "Add Vietnamese Coffee" [ref=f8e498] [cursor=pointer]:
+                - generic [ref=f8e499]: Add
+                - generic [aria-hidden] [ref=f8e500]: +
+            - listitem [ref=f8e501]:
+              - generic [ref=f8e502]:
+                - generic [ref=f8e503]:
+                  - heading "Iced Latte" [level=4] [ref=f8e504]
+                  - generic [ref=f8e505]: 310 Mt
+                - paragraph [ref=f8e506]: Chilled espresso poured over cold milk & ice
+              - button "Add Iced Latte" [ref=f8e507] [cursor=pointer]:
+                - generic [ref=f8e508]: Add
+                - generic [aria-hidden] [ref=f8e509]: +
+            - listitem [ref=f8e510]:
+              - generic [ref=f8e511]:
+                - generic [ref=f8e512]:
+                  - heading "Coffee Frappuccino" [level=4] [ref=f8e513]
+                  - generic [ref=f8e514]: 290 Mt
+                - paragraph [ref=f8e515]: Ice-blended coffee topped with whipped cream
+              - button "Add Coffee Frappuccino" [ref=f8e516] [cursor=pointer]:
+                - generic [ref=f8e517]: Add
+                - generic [aria-hidden] [ref=f8e518]: +
+            - listitem [ref=f8e519]:
+              - generic [ref=f8e520]:
+                - generic [ref=f8e521]:
+                  - heading "Iced Americano" [level=4] [ref=f8e522]
+                  - generic [ref=f8e523]: 250 Mt
+                - paragraph [ref=f8e524]: Chilled espresso with cold water & ice
+              - button "Add Iced Americano" [ref=f8e525] [cursor=pointer]:
+                - generic [ref=f8e526]: Add
+                - generic [aria-hidden] [ref=f8e527]: +
+            - listitem [ref=f8e528]:
+              - generic [ref=f8e529]:
+                - generic [ref=f8e530]:
+                  - heading "Iced Chai Latte" [level=4] [ref=f8e531]
+                  - generic [ref=f8e532]: 290 Mt
+                - paragraph [ref=f8e533]: Chai milk & ice, blended & topped with chantilly
+              - button "Add Iced Chai Latte" [ref=f8e534] [cursor=pointer]:
+                - generic [ref=f8e535]: Add
+                - generic [aria-hidden] [ref=f8e536]: +
+            - listitem [ref=f8e537]:
+              - generic [ref=f8e538]:
+                - generic [ref=f8e539]:
+                  - heading "Chocolate Frappuccino" [level=4] [ref=f8e540]
+                  - generic [ref=f8e541]: 380 Mt
+                - paragraph [ref=f8e542]: Ice-blended chocolate & milk topped with chantilly
+              - button "Add Chocolate Frappuccino" [ref=f8e543] [cursor=pointer]:
+                - generic [ref=f8e544]: Add
+                - generic [aria-hidden] [ref=f8e545]: +
+            - listitem [ref=f8e546]:
+              - generic [ref=f8e547]:
+                - generic [ref=f8e548]:
+                  - heading "Strawberry Frappuccino" [level=4] [ref=f8e549]
+                  - generic [ref=f8e550]: 400 Mt
+                - paragraph [ref=f8e551]: Ice-blended fresh strawberries & milk topped with chantilly
+              - button "Add Strawberry Frappuccino" [ref=f8e552] [cursor=pointer]:
+                - generic [ref=f8e553]: Add
+                - generic [aria-hidden] [ref=f8e554]: +
+            - listitem [ref=f8e555]:
+              - generic [ref=f8e556]:
+                - generic [ref=f8e557]:
+                  - heading "Fruit Freeze" [level=4] [ref=f8e558]
+                  - generic [ref=f8e559]: 380 Mt
+                - paragraph [ref=f8e560]: Refreshing ice-blended mix of fresh fruits
+              - button "Add Fruit Freeze" [ref=f8e561] [cursor=pointer]:
+                - generic [ref=f8e562]: Add
+                - generic [aria-hidden] [ref=f8e563]: +
+            - listitem [ref=f8e564]:
+              - generic [ref=f8e565]:
+                - generic [ref=f8e566]:
+                  - heading "Matcha Frappuccino" [level=4] [ref=f8e567]
+                  - generic [ref=f8e568]: 440 Mt
+                - paragraph [ref=f8e569]: Ice-blended matcha & milk topped with chantilly
+              - button "Add Matcha Frappuccino" [ref=f8e570] [cursor=pointer]:
+                - generic [ref=f8e571]: Add
+                - generic [aria-hidden] [ref=f8e572]: +
+            - listitem [ref=f8e573]:
+              - generic [ref=f8e574]:
+                - generic [ref=f8e575]:
+                  - heading "Affogato" [level=4] [ref=f8e576]
+                  - generic [ref=f8e577]: 260 Mt
+                - paragraph [ref=f8e578]: Ice cream topped with hot espresso
+              - button "Add Affogato" [ref=f8e579] [cursor=pointer]:
+                - generic [ref=f8e580]: Add
+                - generic [aria-hidden] [ref=f8e581]: +
+            - listitem [ref=f8e582]:
+              - generic [ref=f8e583]:
+                - generic [ref=f8e584]:
+                  - heading "Iced Dirty Chai" [level=4] [ref=f8e585]
+                  - generic [ref=f8e586]: 360 Mt
+                - paragraph [ref=f8e587]: Spiced chai with a shot of espresso over ice
+              - button "Add Iced Dirty Chai" [ref=f8e588] [cursor=pointer]:
+                - generic [ref=f8e589]: Add
+                - generic [aria-hidden] [ref=f8e590]: +
+        - region [ref=f8e591]:
+          - generic [ref=f8e592]:
+            - heading "Other Drinks" [level=3] [ref=f8e593]
+            - generic [ref=f8e594]: 10 items
+          - list [ref=f8e595]:
+            - listitem [ref=f8e596]:
+              - generic [ref=f8e598]:
+                - heading "Ginger Shot" [level=4] [ref=f8e599]
+                - generic [ref=f8e600]: 240 Mt
+              - button "Add Ginger Shot" [ref=f8e601] [cursor=pointer]:
+                - generic [ref=f8e602]: Add
+                - generic [aria-hidden] [ref=f8e603]: +
+            - listitem [ref=f8e604]:
+              - generic [ref=f8e605]:
+                - generic [ref=f8e606]:
+                  - heading "Bica Iced Tea" [level=4] [ref=f8e607]
+                  - generic [ref=f8e608]: 200 Mt
+                - paragraph [ref=f8e609]: Homemade iced tea
+              - button "Add Bica Iced Tea" [ref=f8e610] [cursor=pointer]:
+                - generic [ref=f8e611]: Add
+                - generic [aria-hidden] [ref=f8e612]: +
+            - listitem [ref=f8e613]:
+              - generic [ref=f8e615]:
+                - heading "Sparkling Water" [level=4] [ref=f8e616]
+                - generic [ref=f8e617]: 200 Mt
+              - button "Add Sparkling Water" [ref=f8e618] [cursor=pointer]:
+                - generic [ref=f8e619]: Add
+                - generic [aria-hidden] [ref=f8e620]: +
+            - listitem [ref=f8e621]:
+              - generic [ref=f8e623]:
+                - heading "Água das Pedras" [level=4] [ref=f8e624]
+                - generic [ref=f8e625]: 250 Mt
+              - button "Add Água das Pedras" [ref=f8e626] [cursor=pointer]:
+                - generic [ref=f8e627]: Add
+                - generic [aria-hidden] [ref=f8e628]: +
+            - listitem [ref=f8e629]:
+              - generic [ref=f8e631]:
+                - heading "Pumba Water (500 ml)" [level=4] [ref=f8e632]
+                - generic [ref=f8e633]: 100 Mt
+              - button "Add Pumba Water (500 ml)" [ref=f8e634] [cursor=pointer]:
+                - generic [ref=f8e635]: Add
+                - generic [aria-hidden] [ref=f8e636]: +
+            - listitem [ref=f8e637]:
+              - generic [ref=f8e639]:
+                - heading "Água das Pedras Lemon" [level=4] [ref=f8e640]
+                - generic [ref=f8e641]: 250 Mt
+              - button "Add Água das Pedras Lemon" [ref=f8e642] [cursor=pointer]:
+                - generic [ref=f8e643]: Add
+                - generic [aria-hidden] [ref=f8e644]: +
+            - listitem [ref=f8e645]:
+              - generic [ref=f8e646]:
+                - generic [ref=f8e647]:
+                  - heading "Fresh Juice" [level=4] [ref=f8e648]
+                  - generic [ref=f8e649]: Ask Staff
+                - paragraph [ref=f8e650]: Seasonal fresh-pressed juice
+              - button "Ask staff Fresh Juice" [ref=f8e651] [cursor=pointer]:
+                - generic [ref=f8e652]: Ask staff
+                - generic [aria-hidden] [ref=f8e653]: +
+            - listitem [ref=f8e654]:
+              - generic [ref=f8e656]:
+                - heading "Pomegranate Juice" [level=4] [ref=f8e657]
+                - generic [ref=f8e658]: 350 Mt
+              - button "Add Pomegranate Juice" [ref=f8e659] [cursor=pointer]:
+                - generic [ref=f8e660]: Add
+                - generic [aria-hidden] [ref=f8e661]: +
+            - listitem [ref=f8e662]:
+              - generic [ref=f8e663]:
+                - generic [ref=f8e664]:
+                  - heading "Sodas" [level=4] [ref=f8e665]
+                  - generic [ref=f8e666]: 125 Mt
+                - paragraph [ref=f8e667]: Coca-Cola, Fanta Orange or Pineapple
+              - button "Add Sodas" [ref=f8e668] [cursor=pointer]:
+                - generic [ref=f8e669]: Add
+                - generic [aria-hidden] [ref=f8e670]: +
+            - listitem [ref=f8e671]:
+              - generic [ref=f8e672]:
+                - generic [ref=f8e673]:
+                  - heading "Happy Culture Kombucha" [level=4] [ref=f8e674]
+                  - generic [ref=f8e675]: 290 Mt
+                - paragraph [ref=f8e676]: Organic kombucha, varied flavors
+              - button "Add Happy Culture Kombucha" [ref=f8e677] [cursor=pointer]:
+                - generic [ref=f8e678]: Add
+                - generic [aria-hidden] [ref=f8e679]: +
+        - region "Extras" [ref=f8e680]:
+          - generic [ref=f8e681]:
+            - heading "Extras" [level=3] [ref=f8e682]
+            - generic [ref=f8e683]: 06 items
+          - list [ref=f8e684]:
+            - listitem [ref=f8e685]:
+              - generic [ref=f8e687]:
+                - heading "Chantilly" [level=4] [ref=f8e688]
+                - generic [ref=f8e689]: 100 Mt
+              - button "Add Chantilly" [ref=f8e690] [cursor=pointer]:
+                - generic [ref=f8e691]: Add
+                - generic [aria-hidden] [ref=f8e692]: +
+            - listitem [ref=f8e693]:
+              - generic [ref=f8e695]:
+                - heading "Almond Slices" [level=4] [ref=f8e696]
+                - generic [ref=f8e697]: 100 Mt
+              - button "Add Almond Slices" [ref=f8e698] [cursor=pointer]:
+                - generic [ref=f8e699]: Add
+                - generic [aria-hidden] [ref=f8e700]: +
+            - listitem [ref=f8e701]:
+              - generic [ref=f8e703]:
+                - heading "Sun-dried Tomatoes" [level=4] [ref=f8e704]
+                - generic [ref=f8e705]: 150 Mt
+              - button "Add Sun-dried Tomatoes" [ref=f8e706] [cursor=pointer]:
+                - generic [ref=f8e707]: Add
+                - generic [aria-hidden] [ref=f8e708]: +
+            - listitem [ref=f8e709]:
+              - generic [ref=f8e711]:
+                - heading "Extra Shot Espresso" [level=4] [ref=f8e712]
+                - generic [ref=f8e713]: 100 Mt
+              - button "Add Extra Shot Espresso" [ref=f8e714] [cursor=pointer]:
+                - generic [ref=f8e715]: Add
+                - generic [aria-hidden] [ref=f8e716]: +
+            - listitem [ref=f8e717]:
+              - generic [ref=f8e719]:
+                - heading "Caramel, Hazelnut or Vanilla Syrup" [level=4] [ref=f8e720]
+                - generic [ref=f8e721]: 100 Mt
+              - button "Add Caramel, Hazelnut or Vanilla Syrup" [ref=f8e722] [cursor=pointer]:
+                - generic [ref=f8e723]: Add
+                - generic [aria-hidden] [ref=f8e724]: +
+            - listitem [ref=f8e725]:
+              - generic [ref=f8e727]:
+                - heading "Almond or Oat Milk" [level=4] [ref=f8e728]
+                - generic [ref=f8e729]: 100 Mt
+              - button "Add Almond or Oat Milk" [ref=f8e730] [cursor=pointer]:
+                - generic [ref=f8e731]: Add
+                - generic [aria-hidden] [ref=f8e732]: +
+    - generic [ref=f8e734]:
+      - generic [ref=f8e735]:
+        - paragraph [ref=f8e736]: Mundo's Maputo · 657 Av. Julius Nyerere
+        - heading "Find us in Maputo" [level=2] [ref=f8e737]
+      - generic [ref=f8e738]:
+        - generic [ref=f8e739]:
+          - generic [ref=f8e744]:
+            - generic [ref=f8e745]: Address
+            - link "657 Av. Julius Nyerere Maputo 1000, Mozambique" [ref=f8e746] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=657+Av.+Julius+Nyerere%2C+Maputo
+              - text: 657 Av. Julius NyerereMaputo 1000, Mozambique
+          - generic [ref=f8e750]:
+            - generic [ref=f8e751]: Opening hours
+            - generic [ref=f8e752]:
+              - generic [ref=f8e753]:
+                - term [ref=f8e754]: Mon to Fri
+                - definition [ref=f8e755]: 07:00 to 19:00
+              - generic [ref=f8e756]:
+                - term [ref=f8e757]: Saturday
+                - definition [ref=f8e758]: 08:00 to 20:00
+              - generic [ref=f8e759]:
+                - term [ref=f8e760]: Sunday
+                - definition [ref=f8e761]: 08:00 to 18:00
+          - generic [ref=f8e762]:
+            - generic "4.5 out of 5 stars" [ref=f8e763]: "4.5"
+            - generic [ref=f8e766]: 149+ reviews
+          - link "Get directions" [ref=f8e767] [cursor=pointer]:
+            - /url: https://www.google.com/maps/search/?api=1&query=657+Av.+Julius+Nyerere%2C+Maputo
+        - iframe [ref=f8e772]
+  - contentinfo [ref=f8e773]:
+    - generic [ref=f8e774]:
+      - link [ref=f8e775] [cursor=pointer]:
+        - /url: "#top"
+        - img "BICA Maputo" [ref=f8e776]
+      - paragraph [ref=f8e777]: Coffee, fruit and breakfast in the heart of Maputo.
+      - generic [ref=f8e778]:
+        - generic [ref=f8e779]: Follow BICA
+        - link "BICA Maputo on Instagram" [ref=f8e780] [cursor=pointer]:
+          - /url: https://www.instagram.com/bicamaputo/
+        - link "BICA Maputo on TikTok" [ref=f8e784] [cursor=pointer]:
+          - /url: https://www.tiktok.com/@bicamaputo
+          - text: ♪
+    - generic [ref=f8e785]:
+      - generic [ref=f8e786]: © 2026 BICA Maputo
+      - link "+258 84 399 0117" [ref=f8e787] [cursor=pointer]:
+        - /url: https://wa.me/258843990117
+  - complementary [aria-hidden] [ref=f8e788]:
+    - generic [ref=f8e790]:
+      - heading [level=3] [ref=f8e793]: Your BICA order
+      - button [ref=f8e794] [cursor=pointer]
+    - paragraph [ref=f8e798]: 657 Av. Julius Nyerere, Maputo
+    - generic [ref=f8e800]:
+      - paragraph [ref=f8e801]: Your receipt is still empty.
+      - generic [ref=f8e802]: Add a coffee or something fresh from the menu.
+    - generic [ref=f8e804]:
+      - generic [ref=f8e805]: Total
+      - strong [ref=f8e806]: 0 Mt
+    - generic [ref=f8e807]:
+      - generic [aria-hidden] [ref=f8e808]: w
+      - text: Send Order via WhatsApp
+    - paragraph [ref=f8e809]: Your order opens in WhatsApp for confirmation with our team.

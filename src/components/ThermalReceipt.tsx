@@ -1,0 +1,109 @@
+import { useEffect } from "react";
+import { Minus, Plus, X } from "lucide-react";
+import { useLanguage } from "../context/LanguageContext";
+import { useOrder } from "../context/OrderContext";
+
+type ThermalReceiptProps = {
+  mobileOpen?: boolean;
+  mobileDrawer?: boolean;
+  onClose?: () => void;
+};
+
+export function ThermalReceipt({ mobileOpen = false, mobileDrawer = false, onClose }: ThermalReceiptProps) {
+  const { language, t } = useLanguage();
+  const { lines, itemCount, total, setQuantity } = useOrder();
+  useEffect(() => {
+    if (!mobileDrawer || !mobileOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => {
+      if (event.key === "Escape") onClose?.();
+    };
+    document.addEventListener("keydown", closeOnEscape);
+    return () => document.removeEventListener("keydown", closeOnEscape);
+  }, [mobileDrawer, mobileOpen, onClose]);
+
+  const message = language === "pt"
+    ? [
+        "Olá, BICA! Gostaria de pedir:",
+        ...lines.map(({ item, quantity }) => `${quantity} x ${item.name}: ${item.price} Mt`),
+        `Total: ${total} Mt`,
+      ].join("\n")
+    : [
+        "Hi BICA, I would like to order:",
+        ...lines.map(({ item, quantity }) => `${quantity} x ${item.name}: ${item.price} Mt`),
+        `Total: ${total} Mt`,
+      ].join("\n");
+  const whatsappUrl = `https://wa.me/258843990117?text=${encodeURIComponent(message)}`;
+
+  return (
+    <>
+      {mobileOpen && <button className="receipt-backdrop is-visible" type="button" aria-label={t("close")} onClick={onClose} />}
+      <aside
+        id={mobileDrawer ? undefined : "receipt-panel"}
+        className={`receipt-panel${mobileOpen ? " is-open" : ""}`}
+        aria-label={t("receiptTitle")}
+        aria-hidden={mobileDrawer && !mobileOpen ? true : undefined}
+        inert={mobileDrawer && !mobileOpen ? true : undefined}
+      >
+        <div className="receipt-top-edge" aria-hidden="true" />
+        <div className="receipt-heading">
+          <div className="receipt-heading-brand">
+            <img className="receipt-logo" src="/brand/logo.png" alt="BICA Maputo" />
+            <h3>{t("receiptTitle")}</h3>
+          </div>
+          <button className="receipt-close" type="button" aria-label={t("close")} onClick={onClose}>
+            <X size={19} />
+          </button>
+        </div>
+        <p className="receipt-address">657 Av. Julius Nyerere, Maputo</p>
+        <div className="receipt-rule" />
+        {lines.length === 0 ? (
+          <div className="receipt-empty">
+            <p>{t("emptyReceipt")}</p>
+            <span>{t("emptyReceiptAction")}</span>
+          </div>
+        ) : (
+          <ul className="receipt-lines">
+            {lines.map(({ item, quantity }) => (
+              <li className="receipt-line" key={item.id}>
+                <div className="receipt-line-name">
+                  <strong>{item.name}</strong>
+                  <span>{item.price === 0 ? "Ask Staff" : `${item.price * quantity} Mt`}</span>
+                </div>
+                <div className="quantity-stepper" aria-label={`${item.name} quantity`}>
+                  <button type="button" aria-label={`Remove one ${item.name}`} onClick={() => setQuantity(item.id, quantity - 1)}>
+                    <Minus size={13} />
+                  </button>
+                  <span aria-live="polite">{quantity}</span>
+                  <button type="button" aria-label={`Add one ${item.name}`} onClick={() => setQuantity(item.id, quantity + 1)}>
+                    <Plus size={13} />
+                  </button>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="receipt-rule receipt-rule--dashed" />
+        <div className="receipt-total">
+          <span>{t("total")}</span>
+          <strong>{total} Mt</strong>
+        </div>
+        <a
+          className={`whatsapp-button${itemCount === 0 ? " is-disabled" : ""}`}
+          href={itemCount === 0 ? undefined : whatsappUrl}
+          target="_blank"
+          rel="noreferrer"
+          aria-disabled={itemCount === 0}
+          onClick={(event) => {
+            if (itemCount === 0) event.preventDefault();
+            else onClose?.();
+          }}
+        >
+          <span className="whatsapp-mark" aria-hidden="true">w</span>
+          {t("sendOrder")}
+        </a>
+        <p className="receipt-note">{t("receiptNote")}</p>
+        <div className="receipt-bottom-edge" aria-hidden="true" />
+      </aside>
+    </>
+  );
+}
