@@ -104,7 +104,10 @@ export function ThermalReceipt({ mobileOpen = false, mobileDrawer = false, onClo
             else onClose?.();
           }}
         >
-          <span className="whatsapp-mark" aria-hidden="true">w</span>
+          <svg className="whatsapp-mark" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.5 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.1-4.1a8.5 8.5 0 1 1 15.9-4.4Z" />
+            <path d="M8.2 7.3c.2-.3.4-.4.7-.4h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.1.1-.2.3-.1.5.3.5.7 1 1.2 1.5.5.5 1 .9 1.6 1.2.2.1.4.1.5-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .3-.1.7-.3 1-.2.4-.8.8-1.3.9-.5.1-1.2.1-2.1-.3-1.1-.4-2.3-1.2-3.4-2.3-1.1-1.1-1.9-2.4-2.2-3.4-.3-.8-.3-1.5.1-2 .2-.4.7-.9 1.1-1Z" />
+          </svg>
           {t("sendOrder")}
         </a>
         <p className="receipt-note">{t("receiptNote")}</p>

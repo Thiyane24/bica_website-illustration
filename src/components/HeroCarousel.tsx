@@ -611,7 +611,7 @@ export function HeroCarousel({ itemCount, onOpenReceipt }: HeroCarouselProps) {
       <header className="hero-header hero-ui">
         <a className="hero-brand" href="#top" ref={logoRef} aria-label="BICA Maputo home">
           <img src={`${import.meta.env.BASE_URL}brand/logo.png`} alt="" />
-          <span>BICA</span>
+          
         </a>
         <div className="hero-tabs" ref={tabsRef} role="tablist" aria-label="Signature drinks">
           <div className="hero-tabs-track">

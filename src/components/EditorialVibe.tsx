@@ -29,16 +29,8 @@ const storyCards = [
     textKey: "bakedText",
     icon: Cookie,
     className: "story-card story-card--baked",
-    visual: `${import.meta.env.BASE_URL}gallery/cookies-stack.webp`,
-    alt: "A stack of freshly baked stuffed cookies",
-  },
-  {
-    titleKey: "patioTitle",
-    textKey: "patioText",
-    icon: Coffee,
-    className: "story-card story-card--patio",
-    visual: `${import.meta.env.BASE_URL}gallery/patio-guest.jpg`,
-    alt: "A guest enjoying coffee beneath the BICA Maputo and Vumba signs",
+    visual: `${import.meta.env.BASE_URL}gallery/bica-baked-goods.png`,
+    alt: "A BICA team member holding an assortment of baked goods and desserts",
   },
 ] as const;
 
@@ -69,15 +61,6 @@ export function EditorialVibe() {
   return (
     <section className="story-section" id="vibe" ref={sectionRef} data-nav-theme="light">
       <div className="section-wrap">
-        <div className="story-heading">
-          <p className="section-kicker">A little pause in the city</p>
-          <h2>{t("storyTitle")}</h2>
-          <p className="story-tagline">{t("tagline")}</p>
-          <span className="dog-friendly-badge">
-            <Dog size={17} strokeWidth={1.7} aria-hidden="true" />
-            {t("dogFriendlyBadge")}
-          </span>
-        </div>
         <div className="story-grid">
           {storyCards.map(({ titleKey, textKey, icon: Icon, className, visual, alt }) => (
             <article className={className} key={titleKey}>
@@ -91,6 +74,29 @@ export function EditorialVibe() {
               </div>
             </article>
           ))}
+        </div>
+        <div className="story-feature">
+          <div className="story-feature-copy">
+            <div className="story-heading">
+              <p className="section-kicker">A little pause in the city</p>
+              <h2>{t("storyTitle")}</h2>
+              <p className="story-tagline">{t("tagline")}</p>
+            </div>
+          </div>
+          <figure className="story-feature-visual">
+            <div className="story-feature-photo">
+              <img
+                src={`${import.meta.env.BASE_URL}gallery/patio-guest.jpg`}
+                alt="A guest enjoying coffee beneath the BICA Maputo and Vumba signs"
+                loading="lazy"
+              />
+            </div>
+            <figcaption>Espresso Under the BICA Sign · 657 Av. Julius Nyerere</figcaption>
+            <span className="dog-friendly-badge">
+              <Dog size={17} strokeWidth={1.7} aria-hidden="true" />
+              {t("dogFriendlyBadge")}
+            </span>
+          </figure>
         </div>
       </div>
     </section>

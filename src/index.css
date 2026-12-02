@@ -157,11 +157,11 @@ section:focus-visible {
 }
 
 .brand-logo {
-  width: 108px;
+  width: 56px;
   height: 56px;
   display: block;
   object-fit: contain;
-  border-radius: 9px;
+  border-radius: 50%;
   mix-blend-mode: multiply;
 }
 
@@ -755,9 +755,15 @@ section:focus-visible {
 
 .story-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: 1fr;
   align-items: start;
   gap: 18px;
+}
+
+@media (min-width: 768px) {
+  .story-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 
 .story-card {
@@ -767,34 +773,62 @@ section:focus-visible {
   gap: 18px;
 }
 
-.story-card--hospitality {
-  margin-top: 44px;
-}
-
-.story-card--baked {
-  margin-top: 16px;
-}
-
-.story-card--patio {
-  margin-top: 62px;
-}
-
 .story-card-photo {
-  height: clamp(230px, 27vw, 360px);
+  height: clamp(260px, 30vw, 360px);
   overflow: hidden;
   background: #d7d0c4;
 }
 
-.story-card--hospitality .story-card-photo {
-  height: clamp(250px, 31vw, 400px);
+.story-feature {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  align-items: center;
+  gap: 40px;
+  margin-top: clamp(72px, 10vw, 128px);
 }
 
-.story-card--baked .story-card-photo {
-  height: clamp(220px, 25vw, 330px);
+.story-feature-copy {
+  grid-column: span 7;
 }
 
-.story-card--patio .story-card-photo {
-  height: clamp(245px, 29vw, 380px);
+.story-feature-copy .story-heading {
+  max-width: none;
+  margin: 0;
+}
+
+.story-feature-copy .story-heading h2 {
+  font-weight: 700;
+}
+
+.story-feature-visual {
+  grid-column: span 5;
+  min-width: 0;
+  margin: 0;
+}
+
+.story-feature-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: #d7d0c4;
+}
+
+.story-feature-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.story-feature-visual figcaption {
+  margin-top: 12px;
+  color: #514a43;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.story-feature-visual .dog-friendly-badge {
+  margin-top: 12px;
 }
 
 .story-card-photo img {
@@ -1151,11 +1185,11 @@ section:focus-visible {
 }
 
 .receipt-logo {
-  width: 56px;
+  width: 52px;
   height: 52px;
   display: block;
   object-fit: contain;
-  border-radius: 7px;
+  border-radius: 50%;
   mix-blend-mode: multiply;
 }
 
@@ -1320,15 +1354,15 @@ section:focus-visible {
 }
 
 .whatsapp-mark {
-  width: 19px;
-  height: 19px;
-  display: grid;
-  place-items: center;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  font-family: var(--font-editorial);
-  font-size: 14px;
-  font-style: italic;
+  width: 21px;
+  height: 21px;
+  display: block;
+  flex: 0 0 auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
 }
 
 .receipt-note {
@@ -1481,7 +1515,7 @@ section:focus-visible {
 }
 
 .wordmark--footer .brand-logo {
-  width: 112px;
+  width: 62px;
   height: 62px;
 }
 
@@ -1597,24 +1631,14 @@ section:focus-visible {
     right: -18px;
   }
 
-  .story-grid {
-    grid-template-columns: 1fr 1fr;
-    align-items: start;
-    gap: 30px 18px;
+  .story-feature {
+    grid-template-columns: 1fr;
+    gap: 32px;
   }
 
-  .story-card--storefront,
-  .story-card--baked {
-    width: 100%;
-  }
-
-  .story-card--hospitality {
-    margin-top: 32px;
-  }
-
-  .story-card--baked,
-  .story-card--patio {
-    margin-top: 0;
+  .story-feature-copy,
+  .story-feature-visual {
+    grid-column: 1;
   }
 
   .menu-layout {
@@ -1694,7 +1718,7 @@ section:focus-visible {
   }
 
   .brand-logo {
-    width: 82px;
+    width: 44px;
     height: 44px;
   }
 
@@ -1955,43 +1979,14 @@ section:focus-visible {
     font-size: 11px;
   }
 
-  .story-grid {
-    grid-template-columns: 1fr 1fr;
-    gap: 28px 12px;
-  }
-
-  .story-card--storefront {
-    grid-column: 1 / -1;
-    width: 100%;
-  }
-
-  .story-card--hospitality {
-    margin-top: 0;
-  }
-
-  .story-card--baked,
-  .story-card--patio {
-    width: 100%;
-    margin: 0;
-  }
-
-  .story-card--patio {
-    grid-column: 1 / -1;
+  .story-feature {
+    margin-top: 64px;
   }
 
   .story-card-photo,
-  .story-card--hospitality .story-card-photo,
-  .story-card--baked .story-card-photo {
+  .story-feature-photo {
     height: auto;
     aspect-ratio: 4 / 5;
-  }
-
-  .story-card--storefront .story-card-photo {
-    aspect-ratio: 1.25;
-  }
-
-  .story-card--patio .story-card-photo {
-    aspect-ratio: 1.25;
   }
 
   .story-card-copy {
@@ -2151,7 +2146,7 @@ section:focus-visible {
   }
 
   .wordmark--footer .brand-logo {
-    width: 98px;
+    width: 54px;
     height: 54px;
   }
 

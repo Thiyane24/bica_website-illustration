@@ -31,7 +31,7 @@ export const drinks: Drink[] = [
     theme: "#E8C5B0",
     ink: "#f5f1eb",
     eyebrow: "A BICA original",
-    word: "BICA",
+    word: "CAPPUCCINO",
   },
   {
     id: "vietnamese-coffee",
@@ -42,7 +42,7 @@ export const drinks: Drink[] = [
     theme: "#C2B0DC",
     ink: "#f5f1eb",
     eyebrow: "Cold coffee",
-    word: "ICED",
+    word: "VIETNAMESE",
   },
   {
     id: "filthy-chai",
@@ -53,17 +53,17 @@ export const drinks: Drink[] = [
     theme: "#E6B89C",
     ink: "#f5f1eb",
     eyebrow: "Tea with a shot",
-    word: "CHAI",
+    word: "FILTHY CHAI",
   },
   {
     id: "watermelon-mint-cooler",
-    name: "Watermelon & Mint Cooler",
+    name: "Watermelon & Mint Freezo",
     description: "Fresh pressed Maputo watermelon with garden mint",
     price: 350,
     image: `${import.meta.env.BASE_URL}drinks/watermelon-mint.jpg`,
     theme: "#B4D58A",
     ink: "#f5f1eb",
     eyebrow: "Made for Maputo",
-    word: "MELON",
+    word: "MINT",
   },
 ];
