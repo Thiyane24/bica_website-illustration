@@ -64,7 +64,7 @@ export function SiteFooter() {
       <footer className="site-footer">
         <div className="footer-main">
           <a className="wordmark wordmark--footer" href="#top">
-            <img className="brand-logo" src="/brand/logo.png" alt="BICA Maputo" />
+            <img className="brand-logo" src={`${import.meta.env.BASE_URL}brand/logo.png`} alt="BICA Maputo" />
           </a>
           <p>{t("footerLine")}</p>
           <div className="footer-social">

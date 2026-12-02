@@ -13,7 +13,7 @@ const storyCards = [
     textKey: "storefrontText",
     icon: MapPin,
     className: "story-card story-card--storefront",
-    visual: "/gallery/storefront.webp",
+    visual: `${import.meta.env.BASE_URL}gallery/storefront.webp`,
     alt: "BICA's walk-up storefront at Mundo's Maputo",
   },
   {
@@ -21,7 +21,7 @@ const storyCards = [
     textKey: "hospitalityText",
     icon: Coffee,
     className: "story-card story-card--hospitality",
-    visual: "/gallery/cup-patricia.webp",
+    visual: `${import.meta.env.BASE_URL}gallery/cup-patricia.webp`,
     alt: "A handcrafted BICA iced drink with a handwritten name on its cup",
   },
   {
@@ -29,8 +29,16 @@ const storyCards = [
     textKey: "bakedText",
     icon: Cookie,
     className: "story-card story-card--baked",
-    visual: "/gallery/cookies-stack.webp",
+    visual: `${import.meta.env.BASE_URL}gallery/cookies-stack.webp`,
     alt: "A stack of freshly baked stuffed cookies",
+  },
+  {
+    titleKey: "patioTitle",
+    textKey: "patioText",
+    icon: Coffee,
+    className: "story-card story-card--patio",
+    visual: `${import.meta.env.BASE_URL}gallery/patio-guest.jpg`,
+    alt: "A guest enjoying coffee beneath the BICA Maputo and Vumba signs",
   },
 ] as const;
 

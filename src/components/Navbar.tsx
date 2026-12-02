@@ -106,7 +106,7 @@ export function Navbar({ itemCount, onOpenReceipt }: NavbarProps) {
       <header className={`site-nav site-nav--${navTone}${heroVisible ? " site-nav--hero" : ""}`}>
       <div className="nav-inner">
         <a className="wordmark" href="#top" onClick={closeMenu}>
-          <img className="brand-logo" src="/brand/logo.png" alt="BICA Maputo" />
+          <img className="brand-logo" src={`${import.meta.env.BASE_URL}brand/logo.png`} alt="BICA Maputo" />
         </a>
 
         <nav className={`desktop-links${menuOpen ? " is-open" : ""}`} aria-label="Main navigation">

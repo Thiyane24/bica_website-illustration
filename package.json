@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
+    "build:pages": "tsc -b && vite build --base=/bica_website-illustration/",
     "preview": "vite preview",
     "remotion:studio": "remotion studio src/remotion/index.ts",
     "render:promo": "remotion render src/remotion/index.ts BicaPromo out/bica-demo.mp4 --codec=h264 --crf=18",

@@ -2,6 +2,7 @@ import { useEffect } from "react";
 import { Minus, Plus, X } from "lucide-react";
 import { useLanguage } from "../context/LanguageContext";
 import { useOrder } from "../context/OrderContext";
+import { getMenuItemName } from "../data/menu";
 
 type ThermalReceiptProps = {
   mobileOpen?: boolean;
@@ -21,15 +22,20 @@ export function ThermalReceipt({ mobileOpen = false, mobileDrawer = false, onClo
     return () => document.removeEventListener("keydown", closeOnEscape);
   }, [mobileDrawer, mobileOpen, onClose]);
 
+  const askStaffPrice = language === "pt" ? "Sob consulta" : "Ask Staff";
   const message = language === "pt"
     ? [
         "Olá, BICA! Gostaria de pedir:",
-        ...lines.map(({ item, quantity }) => `${quantity} x ${item.name}: ${item.price} Mt`),
+        ...lines.map(({ item, quantity }) =>
+          `${quantity} x ${getMenuItemName(item, language)}: ${item.askStaff ? askStaffPrice : `${item.price * quantity} Mt`}`,
+        ),
         `Total: ${total} Mt`,
       ].join("\n")
     : [
         "Hi BICA, I would like to order:",
-        ...lines.map(({ item, quantity }) => `${quantity} x ${item.name}: ${item.price} Mt`),
+        ...lines.map(({ item, quantity }) =>
+          `${quantity} x ${getMenuItemName(item, language)}: ${item.askStaff ? askStaffPrice : `${item.price * quantity} Mt`}`,
+        ),
         `Total: ${total} Mt`,
       ].join("\n");
   const whatsappUrl = `https://wa.me/258843990117?text=${encodeURIComponent(message)}`;
@@ -47,7 +53,7 @@ export function ThermalReceipt({ mobileOpen = false, mobileDrawer = false, onClo
         <div className="receipt-top-edge" aria-hidden="true" />
         <div className="receipt-heading">
           <div className="receipt-heading-brand">
-            <img className="receipt-logo" src="/brand/logo.png" alt="BICA Maputo" />
+            <img className="receipt-logo" src={`${import.meta.env.BASE_URL}brand/logo.png`} alt="BICA Maputo" />
             <h3>{t("receiptTitle")}</h3>
           </div>
           <button className="receipt-close" type="button" aria-label={t("close")} onClick={onClose}>
@@ -66,15 +72,15 @@ export function ThermalReceipt({ mobileOpen = false, mobileDrawer = false, onClo
             {lines.map(({ item, quantity }) => (
               <li className="receipt-line" key={item.id}>
                 <div className="receipt-line-name">
-                  <strong>{item.name}</strong>
-                  <span>{item.price === 0 ? "Ask Staff" : `${item.price * quantity} Mt`}</span>
+                  <strong>{getMenuItemName(item, language)}</strong>
+                  <span>{item.askStaff ? askStaffPrice : `${item.price * quantity} Mt`}</span>
                 </div>
-                <div className="quantity-stepper" aria-label={`${item.name} quantity`}>
-                  <button type="button" aria-label={`Remove one ${item.name}`} onClick={() => setQuantity(item.id, quantity - 1)}>
+                <div className="quantity-stepper" aria-label={`${getMenuItemName(item, language)} quantity`}>
+                  <button type="button" aria-label={`Remove one ${getMenuItemName(item, language)}`} onClick={() => setQuantity(item.id, quantity - 1)}>
                     <Minus size={13} />
                   </button>
                   <span aria-live="polite">{quantity}</span>
-                  <button type="button" aria-label={`Add one ${item.name}`} onClick={() => setQuantity(item.id, quantity + 1)}>
+                  <button type="button" aria-label={`Add one ${getMenuItemName(item, language)}`} onClick={() => setQuantity(item.id, quantity + 1)}>
                     <Plus size={13} />
                   </button>
                 </div>

@@ -1,14 +1,20 @@
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
-import { menuCategories, menuItems, type MenuCategory } from "../data/menu";
+import {
+  getMenuItemDescription,
+  getMenuItemName,
+  menuCategories,
+  menuItems,
+  type MenuCategory,
+} from "../data/menu";
 import { useLanguage, categoryLabels } from "../context/LanguageContext";
 import { useOrder } from "../context/OrderContext";
 import { ThermalReceipt } from "./ThermalReceipt";
 
 type MenuFilter = "All" | MenuCategory;
 
-function formatPrice(price: number) {
-  return price === 0 ? "Ask Staff" : `${price} Mt`;
+function formatPrice(price: number, language: "en" | "pt") {
+  return price === 0 ? (language === "pt" ? "Sob consulta" : "Ask Staff") : `${price} Mt`;
 }
 
 export function MenuSection() {
@@ -26,11 +32,17 @@ export function MenuSection() {
         items: menuItems.filter((item) => {
           if (item.category !== category) return false;
           if (!query) return true;
-          return `${item.name} ${item.description ?? ""}`.toLocaleLowerCase().includes(query);
+          const searchableText = [
+            item.name,
+            item.namePt,
+            item.description ?? "",
+            item.descriptionPt ?? "",
+          ].join(" ").toLocaleLowerCase();
+          return searchableText.includes(query);
         }),
       }))
       .filter((group) => group.items.length > 0);
-  }, [activeCategory, search]);
+  }, [activeCategory, language, search]);
 
   return (
     <section className="menu-section" id="menu" data-nav-theme="light">
@@ -74,30 +86,57 @@ export function MenuSection() {
                 <section className="menu-group" key={category} aria-labelledby={`group-${category}`}>
                   <div className="menu-group-heading">
                     <h3 id={`group-${category}`}>{categoryLabels[language][category]}</h3>
-                    <span>{String(items.length).padStart(2, "0")} items</span>
+                    <span>{String(items.length).padStart(2, "0")} {language === "pt" ? "artigos" : "items"}</span>
                   </div>
                   <ul className="menu-list">
-                    {items.map((item) => (
-                      <li className="menu-item" key={item.id}>
-                        <div className="menu-item-copy">
-                          <div className="menu-item-title">
-                            <h4>{item.name}</h4>
-                            <span className="menu-item-price">{formatPrice(item.price)}</span>
+                    {items.filter((item) => !item.addOn).map((item) => {
+                      const name = getMenuItemName(item, language);
+                      const description = getMenuItemDescription(item, language);
+                      return (
+                        <li className="menu-item" key={item.id}>
+                          <div className="menu-item-copy">
+                            <div className="menu-item-title">
+                              <h4>{name}</h4>
+                              <span className="menu-item-price">{formatPrice(item.price, language)}</span>
+                            </div>
+                            {description && <p>{description}</p>}
                           </div>
-                          {item.description && <p>{item.description}</p>}
-                        </div>
-                        <button
-                          className="add-item-button"
-                          type="button"
-                          onClick={() => addItem(item)}
-                          aria-label={`${item.askStaff ? t("askStaff") : t("add")} ${item.name}`}
-                        >
-                          <span>{item.askStaff ? t("askStaff") : t("add")}</span>
-                          <span className="add-plus" aria-hidden="true">+</span>
-                        </button>
-                      </li>
-                    ))}
+                          <button
+                            className="add-item-button"
+                            type="button"
+                            onClick={() => addItem(item)}
+                            aria-label={`${item.askStaff ? t("askStaff") : t("add")} ${name}`}
+                          >
+                            <span>{item.askStaff ? t("askStaff") : t("add")}</span>
+                            <span className="add-plus" aria-hidden="true">+</span>
+                          </button>
+                        </li>
+                      );
+                    })}
                   </ul>
+                  {items.some((item) => item.addOn) && (
+                    <div className="menu-addons">
+                      <h4>{t("makeYourOwnFillings")}</h4>
+                      <div className="menu-addon-pills">
+                        {items.filter((item) => item.addOn).map((item) => {
+                          const name = getMenuItemName(item, language);
+                          return (
+                            <button
+                              className="menu-addon-pill"
+                              key={item.id}
+                              type="button"
+                              onClick={() => addItem(item)}
+                              aria-label={`${t("add")} ${name}, ${formatPrice(item.price, language)}`}
+                            >
+                              <span>{name}</span>
+                              <span className="menu-addon-price">{formatPrice(item.price, language)}</span>
+                              <span className="menu-addon-plus" aria-hidden="true">+</span>
+                            </button>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
                 </section>
               ))
             ) : (

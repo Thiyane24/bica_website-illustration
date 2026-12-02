@@ -117,7 +117,9 @@ function getSlideOrderItem(drink: Drink): MenuItem {
   return menuItems.find((item) => item.id === drink.id) ?? {
     id: drink.id,
     name: drink.name,
+    namePt: drink.name,
     description: drink.description,
+    descriptionPt: drink.description,
     price: drink.price,
     category: "Cold Drinks",
   };
@@ -608,7 +610,7 @@ export function HeroCarousel({ itemCount, onOpenReceipt }: HeroCarouselProps) {
 
       <header className="hero-header hero-ui">
         <a className="hero-brand" href="#top" ref={logoRef} aria-label="BICA Maputo home">
-          <img src="/brand/logo.png" alt="" />
+          <img src={`${import.meta.env.BASE_URL}brand/logo.png`} alt="" />
           <span>BICA</span>
         </a>
         <div className="hero-tabs" ref={tabsRef} role="tablist" aria-label="Signature drinks">
